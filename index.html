@@ -1,0 +1,221 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gestureZ | Smart Gesture Control</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1020;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #252d42;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #65e6c4;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 24px;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 8vw, 85px);
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #65e6c4;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #b8c2d8;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 13px 25px;
+            background: #65e6c4;
+            color: #0b1020;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 34px;
+            margin-bottom: 20px;
+            color: #65e6c4;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            margin-top: 35px;
+        }
+
+        .card {
+            background: #151d32;
+            padding: 28px;
+            border-radius: 14px;
+            border: 1px solid #293650;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+        }
+
+        .card p, .about p {
+            color: #b8c2d8;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            color: #8793aa;
+            border-top: 1px solid #252d42;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">gestureZ</div>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#technology">Technology</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Control with <span>Gestures.</span></h1>
+
+        <p>
+            gestureZ is a smart laptop-control project that uses
+            hand gestures to interact with your computer without
+            depending entirely on a traditional mouse or keyboard.
+        </p>
+
+        <a class="button"
+           href="https://github.com/bhavana-afk/gestureZ">
+            Explore on GitHub
+        </a>
+    </div>
+
+    <section id="about" class="about">
+        <h2>About gestureZ</h2>
+
+        <p>
+            gestureZ uses computer vision and hand tracking to
+            recognize hand movements through a webcam and translate
+            them into laptop actions. Our goal is to make computer
+            interaction more intuitive and interactive.
+        </p>
+    </section>
+
+    <section id="features">
+        <h2>Features</h2>
+
+        <div class="features">
+
+            <div class="card">
+                <h3>🖱️ Cursor Control</h3>
+                <p>Move the cursor using hand movements.</p>
+            </div>
+
+            <div class="card">
+                <h3>👆 Click Control</h3>
+                <p>Perform left and right clicks using gestures.</p>
+            </div>
+
+            <div class="card">
+                <h3>🤘 Scroll Control</h3>
+                <p>Scroll through content using finger movements.</p>
+            </div>
+
+            <div class="card">
+                <h3>↔️ Navigation</h3>
+                <p>Navigate using horizontal hand swipes.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="technology">
+        <h2>Technology Stack</h2>
+
+        <div class="features">
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>Main programming language.</p>
+            </div>
+
+            <div class="card">
+                <h3>OpenCV</h3>
+                <p>Webcam and image processing.</p>
+            </div>
+
+            <div class="card">
+                <h3>MediaPipe</h3>
+                <p>Hand tracking and landmark detection.</p>
+            </div>
+
+            <div class="card">
+                <h3>PyAutoGUI</h3>
+                <p>Computer interaction and automation.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 gestureZ | Smart Gesture Control Project</p>
+    </footer>
+
+</body>
+</html>
+```
